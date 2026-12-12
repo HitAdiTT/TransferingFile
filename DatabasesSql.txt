@@ -1,0 +1,27 @@
+create datadase medbud
+
+CREATE TABLE reminder (
+    UID VARCHAR(40),
+    Name VARCHAR(100),
+    Dose VARCHAR(100),
+    Time VARCHAR(20)
+);
+
+CREATE TABLE user (
+    Name VARCHAR(40),
+    UserID VARCHAR(40) NOT NULL,
+    Age INT(11),
+    Password VARCHAR(40),
+    Type VARCHAR(40),
+    PRIMARY KEY (UserID)
+);
+
+CREATE TABLE meds (
+    medicine_id INT(11) NOT NULL AUTO_INCREMENT,
+    UserID VARCHAR(40),
+    medicine_name VARCHAR(100),
+    category VARCHAR(50),
+    quantity INT(11),
+    expiry_date DATE,
+    PRIMARY KEY (medicine_id)
+);
