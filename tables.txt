@@ -1,0 +1,52 @@
+CREATE TABLE MeDBuD_User
+    -> (Name varchar(40),
+    -> UserID int(6) Primary Key,
+    -> Age int,
+    -> Password varchar(20),
+    -> Type varchar(15));
+
+CREATE TABLE MedBud_Connect
+    -> (User_UID int,
+    -> Oversee_UID int);
+
+CREATE TABLE MedBud_MedDose
+    -> (UID int,
+    -> Med_Name varchar(40),
+    -> Time datetime,
+    -> Expiry_Date date,
+    -> Dosage varchar(100));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+UPDATED VERSION:-
+
+CREATE TABLE MEDS
+(medicine_id INT PRIMARY KEY AUTO_INCREMENT,
+medicine_name VARCHAR(100),
+category VARCHAR(50),
+quantity INT,
+expiry_date DATE );

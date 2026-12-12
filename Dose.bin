@@ -1,0 +1,4 @@
+def medicines():
+    print("Schedule clicked!!!")
+    root.destroy()
+    import Schedule
