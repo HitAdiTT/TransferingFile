@@ -9,7 +9,8 @@ db = mysql.connector.connect(
     host="localhost",
     user="root",
     password="password",
-    database="medbud"
+    database="medbud",
+    charset = "utf8"
 )
 
 cursor = db.cursor()
