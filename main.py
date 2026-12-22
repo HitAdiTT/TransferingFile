@@ -37,7 +37,8 @@ def get_database_connection():
         host="localhost",
         user="root",
         password="password",
-        database="MedBud"
+        database="MedBud",
+        charset = "utf8"
     )
 
     return mydb
