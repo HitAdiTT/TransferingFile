@@ -62,7 +62,8 @@ def signup(username,password,name,age,account):
         host="localhost",
         user="root",
         password="password",
-        database="medbud"
+        database="medbud",
+           charset = "utf8"
     )
        cursor = db.cursor()
 
@@ -93,7 +94,8 @@ def Login(user,pwd):
         host="localhost",
         user="root",
         password="password",
-        database="medbud"
+        database="medbud",
+        charset = "utf8"
     )
 
     cursor = db.cursor()
@@ -119,7 +121,8 @@ def CreateConnection(user, connector):
         host="localhost",
         user="root",
         password="password",
-        database="medbud"
+        database="medbud",
+        charset = "utf8"
     )
 
     cursor = db.cursor()
@@ -148,7 +151,8 @@ def DestroyConnection(user, connector):
             host="localhost",
             user="root",
             password="password",
-            database="medbud"
+            database="medbud",
+            charset = "utf8"
         )
 
         cursor = db.cursor()
@@ -209,7 +213,8 @@ def inventroy():
         host="localhost",
         user="root",
         password="password",
-        database="medbud"
+        database="medbud",
+        charset = "utf8"
     )
 
     cursor = db.cursor()
